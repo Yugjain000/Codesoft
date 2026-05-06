@@ -1,0 +1,9 @@
+
+--- New Session: 2026-05-06 18:11:40 ---
+[2026-05-06 18:11:40] Bot: Hi there! I'm ready to chat.
+[2026-05-06 18:11:56] User: Hi
+[2026-05-06 18:11:56] Bot: Hello! How can I help you today?
+[2026-05-06 18:12:04] User: Complete my task
+[2026-05-06 18:12:04] Bot: I'm sorry, I don't understand that. My responses are limited by simple predefined rules. Could you rephrase?
+[2026-05-06 18:12:11] User: quit
+[2026-05-06 18:12:11] Bot: Goodbye! Shutting down.
